@@ -40,7 +40,7 @@ a:hover { color: var(--lagoon); }
 .site-header { background: var(--lagoon); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 18px; }
 .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
-.brand svg { width: 38px; height: 38px; }
+.brand img { width: 46px; height: 46px; display: block; margin: -4px 0; }
 .wordmark { font-weight: 800; font-size: 22px; letter-spacing: -0.03em; color: #fff; line-height: 1; }
 .wordmark span { color: var(--aqua); }
 .header-cta {
